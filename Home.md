@@ -8,3 +8,10 @@ By using droxy I can workaround using PHPStorm integration for docker or docker-
 a local php version (which is not installed, but proxied to the approrpiate container)
 
 I hope this tool can help in some other ways as well and I'm happy to see some of your examples.
+
+## Demo Project
+> droxy integrated to PHPStorm demo project.
+
+I created a demo project to develop the required droxy settings for PHPStorm integration.  
+This is a "always in progress" repo, walk through the commits.  
+[demo project](https://github.com/Oppodelldog/droxy-phpstorm-integration)
