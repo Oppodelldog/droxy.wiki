@@ -1,6 +1,6 @@
 Execute docker php inside WSL
 
-   [[command]]
+    [[command]]
      name="php8"
      image="php:8.0"
      entryPoint="php"
